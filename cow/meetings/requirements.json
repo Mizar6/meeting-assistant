@@ -1,0 +1,202 @@
+{
+  "requirements": [
+    {
+      "id": "req-cf7c78be",
+      "customer": "未明确",
+      "summary": "支持导出 Word 和 PDF",
+      "status": "open",
+      "first_seen": "demo-2026-12-23",
+      "last_seen": "demo-2026-12-23",
+      "history": [
+        {
+          "meeting_id": "demo-2026-12-23",
+          "date": "2026-12-23",
+          "change": "new",
+          "summary": "支持导出 Word 和 PDF",
+          "evidence": "李四（研发）：客户要求支持导出 Word 和 PDF，时间下周五。",
+          "start": "00:05",
+          "end": "00:15"
+        }
+      ]
+    },
+    {
+      "id": "req-mobile-access",
+      "customer": "企业客户",
+      "summary": "移动端访问：先上线 PWA，原生 App 延至 Q3",
+      "status": "open",
+      "first_seen": "seed-2026-12-08-roadmap",
+      "last_seen": "seed-2026-12-15-roadmap-followup",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-08-roadmap",
+          "date": "2026-12-08",
+          "change": "new",
+          "summary": "支持移动端访问",
+          "evidence": "唐凯：头部企业客户 Kroll、Hartmann 等五家，续约前都问移动端，已经算阻断项。",
+          "start": "00:20",
+          "end": "00:45"
+        },
+        {
+          "meeting_id": "seed-2026-12-15-roadmap-followup",
+          "date": "2026-12-15",
+          "change": "modified",
+          "summary": "移动端访问：先上线 PWA，原生 App 延至 Q3",
+          "evidence": "陈岚：决策：PWA 先行，原生放 Q3。",
+          "start": "02:15",
+          "end": "03:00"
+        }
+      ]
+    },
+    {
+      "id": "req-onboarding-redesign",
+      "customer": "未明确",
+      "summary": "新用户引导流程改版，先上线 A 版本",
+      "status": "open",
+      "first_seen": "seed-2026-12-08-roadmap",
+      "last_seen": "seed-2026-12-15-roadmap-followup",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-08-roadmap",
+          "date": "2026-12-08",
+          "change": "new",
+          "summary": "新用户引导流程改版",
+          "evidence": "倪静：新引导流程 mockup 这版反馈不错。",
+          "start": "02:25",
+          "end": "03:00"
+        },
+        {
+          "meeting_id": "seed-2026-12-15-roadmap-followup",
+          "date": "2026-12-15",
+          "change": "modified",
+          "summary": "新用户引导流程改版，先上线 A 版本",
+          "evidence": "陈岚：引导改版 A 版本进入开发。",
+          "start": "02:15",
+          "end": "03:00"
+        }
+      ]
+    },
+    {
+      "id": "req-csv-export-fix",
+      "customer": "企业客户",
+      "summary": "CSV 导出错误已修复",
+      "status": "open",
+      "first_seen": "seed-2026-12-08-roadmap",
+      "last_seen": "seed-2026-12-15-roadmap-followup",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-08-roadmap",
+          "date": "2026-12-08",
+          "change": "new",
+          "summary": "修复 CSV 导出错误",
+          "evidence": "唐凯：CSV 导出 bug 客户投诉很多。",
+          "start": "03:25",
+          "end": "03:50"
+        },
+        {
+          "meeting_id": "seed-2026-12-15-roadmap-followup",
+          "date": "2026-12-15",
+          "change": "modified",
+          "summary": "CSV 导出错误已修复",
+          "evidence": "陈岚：CSV 修复已合并，12 月 14 日解决。",
+          "start": "02:15",
+          "end": "03:00"
+        }
+      ]
+    },
+    {
+      "id": "req-passkeys",
+      "customer": "未明确",
+      "summary": "支持 Passkey 无密码登录（分阶段）",
+      "status": "open",
+      "first_seen": "seed-2026-11-25-auth",
+      "last_seen": "seed-2026-11-25-auth",
+      "history": [
+        {
+          "meeting_id": "seed-2026-11-25-auth",
+          "date": "2026-11-25",
+          "change": "new",
+          "summary": "支持 Passkey 无密码登录（分阶段）",
+          "evidence": "林晓：目标是用 passkey 替代密码。",
+          "start": "00:00",
+          "end": "00:25"
+        }
+      ]
+    },
+    {
+      "id": "req-legacy-auth-compat",
+      "customer": "老系统客户",
+      "summary": "兼容旧系统登录方式并提供迁移路径",
+      "status": "open",
+      "first_seen": "seed-2026-11-25-auth",
+      "last_seen": "seed-2026-11-25-auth",
+      "history": [
+        {
+          "meeting_id": "seed-2026-11-25-auth",
+          "date": "2026-11-25",
+          "change": "new",
+          "summary": "兼容旧系统登录方式并提供迁移路径",
+          "evidence": "陈默：老系统还有客户在用，不能一步切换，建议分阶段。",
+          "start": "00:25",
+          "end": "01:05"
+        }
+      ]
+    },
+    {
+      "id": "req-batch-api",
+      "customer": "企业客户",
+      "summary": "批量处理 API",
+      "status": "open",
+      "first_seen": "seed-2026-12-10-strategy",
+      "last_seen": "seed-2026-12-10-strategy",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-10-strategy",
+          "date": "2026-12-10",
+          "change": "new",
+          "summary": "批量处理 API",
+          "evidence": "赵琪：批量处理 API 是现有客户扩量的第一阻塞。",
+          "start": "01:10",
+          "end": "01:50"
+        }
+      ]
+    },
+    {
+      "id": "req-custom-fields",
+      "customer": "全部客户",
+      "summary": "自定义字段抽取模板",
+      "status": "open",
+      "first_seen": "seed-2026-12-10-strategy",
+      "last_seen": "seed-2026-12-10-strategy",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-10-strategy",
+          "date": "2026-12-10",
+          "change": "new",
+          "summary": "自定义字段抽取模板",
+          "evidence": "韩磊：自定义字段模板也高优。",
+          "start": "01:50",
+          "end": "02:30"
+        }
+      ]
+    },
+    {
+      "id": "req-webhooks",
+      "customer": "技术型客户",
+      "summary": "Webhook 集成",
+      "status": "open",
+      "first_seen": "seed-2026-12-10-strategy",
+      "last_seen": "seed-2026-12-10-strategy",
+      "history": [
+        {
+          "meeting_id": "seed-2026-12-10-strategy",
+          "date": "2026-12-10",
+          "change": "new",
+          "summary": "Webhook 集成",
+          "evidence": "唐凯：Webhook 集成可以排在批量 API 之后。",
+          "start": "02:30",
+          "end": "03:10"
+        }
+      ]
+    }
+  ]
+}

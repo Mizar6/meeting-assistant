@@ -1,0 +1,41 @@
+{
+  "meeting_id": "demo-2026-12-23",
+  "title": "客户需求评审（示例）",
+  "date": "2026-12-23",
+  "extracted_at": "2026-12-23T04:19:56",
+  "transcript_truncated": false,
+  "requirements": [
+    {
+      "id": "req-cf7c78be",
+      "customer": "未明确",
+      "summary": "支持导出 Word 和 PDF",
+      "change": "new",
+      "evidence": "李四（研发）：客户要求支持导出 Word 和 PDF，时间下周五。",
+      "start": "00:05",
+      "end": "00:15"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "act-80135e94",
+      "owner": "王五",
+      "task": "测试",
+      "due": "下周三",
+      "assigned_by": "张三",
+      "status": "open",
+      "evidence": "王五（测试）：我下周三之前给测试报告。",
+      "start": "00:25",
+      "end": "00:35"
+    }
+  ],
+  "decisions": [
+    {
+      "summary": "先做 Word，PDF 放到下个版本",
+      "evidence": "张三（产品经理）：先做 Word，PDF 放到下个版本；王五负责测试。",
+      "start": "00:15",
+      "end": "00:25"
+    }
+  ],
+  "questions": [],
+  "risks": []
+}

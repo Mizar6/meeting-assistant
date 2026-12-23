@@ -1,0 +1,103 @@
+{
+  "meeting_id": "seed-2026-11-25-auth",
+  "title": "登录体验升级评审",
+  "date": "2026-11-25",
+  "extracted_at": "2026-11-25T16:00:00",
+  "transcript_truncated": false,
+  "requirements": [
+    {
+      "id": "req-passkeys",
+      "customer": "未明确",
+      "summary": "支持 Passkey 无密码登录（分阶段）",
+      "change": "new",
+      "evidence": "林晓：目标是用 passkey 替代密码。",
+      "start": "00:00",
+      "end": "00:25"
+    },
+    {
+      "id": "req-legacy-auth-compat",
+      "customer": "老系统客户",
+      "summary": "兼容旧系统登录方式并提供迁移路径",
+      "change": "new",
+      "evidence": "陈默：老系统还有客户在用，不能一步切换，建议分阶段。",
+      "start": "00:25",
+      "end": "01:05"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "act-auth-1",
+      "owner": "林晓",
+      "task": "输出 passkey 规格与分阶段要求",
+      "due": "2026-12-02",
+      "assigned_by": "林晓",
+      "status": "open",
+      "evidence": "林晓：林晓 12 月 2 日给规格。",
+      "start": "03:50",
+      "end": "04:40"
+    },
+    {
+      "id": "act-auth-2",
+      "owner": "周哲",
+      "task": "输出各阶段登录流程设计稿",
+      "due": "2026-12-05",
+      "assigned_by": "林晓",
+      "status": "open",
+      "evidence": "林晓：周哲 12 月 5 日给设计。",
+      "start": "03:50",
+      "end": "04:40"
+    },
+    {
+      "id": "act-auth-3",
+      "owner": "陈默",
+      "task": "输出现有用户迁移计划",
+      "due": "2026-12-08",
+      "assigned_by": "林晓",
+      "status": "open",
+      "evidence": "林晓：陈默 12 月 8 日给迁移计划。",
+      "start": "03:50",
+      "end": "04:40"
+    },
+    {
+      "id": "act-auth-4",
+      "owner": "赵琪",
+      "task": "输出部署方案",
+      "due": "2026-12-08",
+      "assigned_by": "林晓",
+      "status": "open",
+      "evidence": "林晓：赵琪 12 月 8 日给部署方案。",
+      "start": "03:50",
+      "end": "04:40"
+    }
+  ],
+  "decisions": [
+    {
+      "summary": "采用分阶段 passkey 方案：Web、移动端、旧系统迁移",
+      "evidence": "林晓：Phase 1 Web passkey，Phase 2 移动端，Phase 3 老系统迁移。",
+      "start": "01:45",
+      "end": "02:40"
+    },
+    {
+      "summary": "认证性能问题列为观察项，不阻塞当前方案",
+      "evidence": "陈默：当前认证性能问题不是阻塞项，新架构会顺带解决。",
+      "start": "03:20",
+      "end": "03:50"
+    }
+  ],
+  "questions": [
+    {
+      "summary": "旧系统迁移的截止时间是什么？",
+      "evidence": "林晓：旧系统最终要迁移。",
+      "start": "01:05",
+      "end": "01:45"
+    }
+  ],
+  "risks": [
+    {
+      "summary": "旧系统兼容性可能拖长整体迁移周期",
+      "evidence": "陈默：老系统还有客户在用，不能一步切换。",
+      "start": "00:25",
+      "end": "01:05"
+    }
+  ]
+}

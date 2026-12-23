@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能会议助手结构图</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600&family=DM+Sans:wght@400;500;600;700&display=swap');
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1600px; height: 860px; overflow: hidden; background: #eef1ec; }
+  body { font-family: 'DM Sans', 'Microsoft YaHei', sans-serif; color: #101722; padding: 32px 44px; }
+  .header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 26px; }
+  .eyebrow { color: #2f5bff; font-size: 12px; letter-spacing: .12em; font-weight: 700; }
+  h1 { margin: 4px 0 0; font-family: 'Noto Serif SC', 'Songti SC', serif; font-size: 34px; letter-spacing: -.05em; color: #1f3a5f; }
+  .subtitle { color: #6f7b78; font-size: 13px; }
+  .subtitle strong { color: #1f3a5f; }
+  .flow { display: flex; align-items: stretch; gap: 0; height: 430px; }
+  .layer { width: 340px; background: #f8f9f5; border: 1px solid #d8dfd6; border-top: 6px solid var(--accent); border-radius: 20px; padding: 20px 20px 18px; box-shadow: 0 10px 30px rgba(18,32,44,.06); display: flex; flex-direction: column; }
+  .layer-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px; }
+  .owner { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+  .layer-title { font-family: 'Noto Serif SC', 'Songti SC', serif; font-size: 20px; font-weight: 600; letter-spacing: -.04em; line-height: 1.2; }
+  .layer-sub { color: #6f7b78; font-size: 10px; margin-top: 3px; }
+  .items { display: flex; flex-direction: column; gap: 8px; }
+  .item { background: #fff; border: 1px solid #dfe6df; border-radius: 11px; padding: 10px 12px; }
+  .item strong { display: block; font-size: 12px; font-weight: 600; color: #182233; }
+  .item span { display: block; color: #6f7b78; font-size: 10px; margin-top: 3px; line-height: 1.35; }
+  .item.pale { background: rgba(255,255,255,.48); }
+  .connector { width: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; }
+  .connector .label { writing-mode: vertical-rl; color: #6f7b78; font-size: 9px; letter-spacing: .04em; }
+  .connector .arrow { color: var(--accent); font-size: 26px; font-weight: 700; }
+  .bottom { display: grid; grid-template-columns: 1.6fr 1fr; gap: 18px; margin-top: 22px; }
+  .band { background: #f8f9f5; border: 1px solid #d8dfd6; border-radius: 16px; padding: 16px 20px; }
+  .band-title { font-size: 11px; color: #1f3a5f; font-weight: 700; margin-bottom: 8px; }
+  .band-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { background: #eaf2f7; border: 1px solid #d5e2ec; border-radius: 999px; padding: 5px 10px; font-size: 10px; color: #2f4157; }
+  .band.dark { background: #111a27; border-color: #111a27; color: #eef1ec; }
+  .band.dark .band-title { color: #b8e6cf; }
+  .band.dark .note { color: rgba(238,241,236,.72); font-size: 10px; line-height: 1.5; }
+  .foot { margin-top: 14px; color: #6f7b78; font-size: 10px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="eyebrow">PROJECT ARCHITECTURE / 2026</div>
+      <h1>智能会议助手 · 系统结构图</h1>
+    </div>
+    <div class="subtitle">从 <strong>声音</strong> 到 <strong>结论</strong>，从 <strong>会议</strong> 到 <strong>行动</strong></div>
+  </div>
+
+  <div class="flow">
+    <section class="layer" style="--accent:#1f7a68">
+      <div class="layer-head">
+        <div><div class="layer-title">语音与采集层</div><div class="layer-sub">INPUT / SPEECH</div></div>
+        <span class="owner">B</span>
+      </div>
+      <div class="items">
+        <div class="item"><strong>Windows 实时采集</strong><span>系统声 WASAPI loopback + 麦克风</span></div>
+        <div class="item"><strong>音频文件上传</strong><span>wav / mp3 / m4a / webm</span></div>
+        <div class="item"><strong>WhisperLiveKit :8000</strong><span>FastAPI + FunASR / SenseVoice</span></div>
+        <div class="item"><strong>说话人分离</strong><span>Sortformer；保留 speaker 标签</span></div>
+        <div class="item pale"><strong>输出</strong><span>16k mono PCM、时间戳分段</span></div>
+      </div>
+    </section>
+
+    <div class="connector" style="--accent:#1f7a68">
+      <span class="label">带时间戳分段</span>
+      <span class="arrow">→</span>
+    </div>
+
+    <section class="layer" style="--accent:#2f5bff">
+      <div class="layer-head">
+        <div><div class="layer-title">数据与服务层</div><div class="layer-sub">DATA / SERVICE</div></div>
+        <span class="owner">C</span>
+      </div>
+      <div class="items">
+        <div class="item"><strong>Ingest API :8765</strong><span>采集会话 / 上传转写入库</span></div>
+        <div class="item"><strong>会议 JSON 存储</strong><span>每场会议一个文件，记录转写与纪要</span></div>
+        <div class="item"><strong>需求 registry</strong><span>跨会议需求变更历史</span></div>
+        <div class="item"><strong>任务 / 决策 / 会话</strong><span>结构化数据与持久化聊天</span></div>
+        <div class="item pale"><strong>REST API :8770</strong><span>统一对前端提供数据与控制</span></div>
+      </div>
+    </section>
+
+    <div class="connector" style="--accent:#2f5bff">
+      <span class="label">会议数据 / 历史</span>
+      <span class="arrow">→</span>
+    </div>
+
+    <section class="layer" style="--accent:#7a4fd6">
+      <div class="layer-head">
+        <div><div class="layer-title">智能体层</div><div class="layer-sub">AGENT / REASONING</div></div>
+        <span class="owner">A</span>
+      </div>
+      <div class="items">
+        <div class="item"><strong>CowAgent</strong><span>Agent 循环、工具调用、上下文管理</span></div>
+        <div class="item"><strong>14 个会议 MCP 工具</strong><span>纪要 / 结构化 / 需求 / 任务 / 决策</span></div>
+        <div class="item"><strong>2 个技能</strong><span>meeting-minutes / meeting-qa</span></div>
+        <div class="item"><strong>DeepSeek 模型</strong><span>deepseek-flash；Ollama 本地回退</span></div>
+        <div class="item pale"><strong>外部接口 :9899</strong><span>OpenAI 兼容 /v1/chat/completions</span></div>
+      </div>
+    </section>
+
+    <div class="connector" style="--accent:#7a4fd6">
+      <span class="label">REST JSON</span>
+      <span class="arrow">→</span>
+    </div>
+
+    <section class="layer" style="--accent:#e86f3a">
+      <div class="layer-head">
+        <div><div class="layer-title">应用与表现层</div><div class="layer-sub">APP / INTERFACE</div></div>
+        <span class="owner">D</span>
+      </div>
+      <div class="items">
+        <div class="item"><strong>React 工作台</strong><span>会议 / 需求 / 任务 / 问答</span></div>
+        <div class="item"><strong>会议详情</strong><span>纪要 / 转写 / 结构化 / 发言统计</span></div>
+        <div class="item"><strong>交互控制</strong><span>录音启停 / 文件上传 / 会话切换</span></div>
+        <div class="item"><strong>导出与检索</strong><span>Markdown / Word / 会议搜索</span></div>
+        <div class="item pale"><strong>生产访问 :8770</strong><span>构建产物由 API 服务托管</span></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bottom">
+    <div class="band">
+      <div class="band-title">质量与交付层 · E</div>
+      <div class="band-row">
+        <span class="chip">测试用例</span>
+        <span class="chip">端到端验收</span>
+        <span class="chip">种子数据</span>
+        <span class="chip">启动脚本</span>
+        <span class="chip">文档与交付</span>
+        <span class="chip">真实会议验收</span>
+        <span class="chip">Docker / Vue 后续</span>
+      </div>
+    </div>
+    <div class="band dark">
+      <div class="band-title">运行边界</div>
+      <div class="note">Windows 本地运行；旧 CowAgent 前端 9899 根路径已 303 跳转到 8770，日志/集成/配置页面移除，后端 API 保留。</div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>数据流：输入 → 语音 → 数据 → 智能体 → 应用</span>
+    <span>当前版本 v1.0 · 2026-12-23</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "meeting_id": "seed-2026-12-10-strategy",
+  "title": "Q4 产品战略与路线图评审",
+  "date": "2026-12-10",
+  "extracted_at": "2026-12-10T17:00:00",
+  "transcript_truncated": false,
+  "requirements": [
+    {
+      "id": "req-batch-api",
+      "customer": "企业客户",
+      "summary": "批量处理 API",
+      "change": "new",
+      "evidence": "赵琪：批量处理 API 是现有客户扩量的第一阻塞。",
+      "start": "01:10",
+      "end": "01:50"
+    },
+    {
+      "id": "req-custom-fields",
+      "customer": "全部客户",
+      "summary": "自定义字段抽取模板",
+      "change": "new",
+      "evidence": "韩磊：自定义字段模板也高优。",
+      "start": "01:50",
+      "end": "02:30"
+    },
+    {
+      "id": "req-webhooks",
+      "customer": "技术型客户",
+      "summary": "Webhook 集成",
+      "change": "new",
+      "evidence": "唐凯：Webhook 集成可以排在批量 API 之后。",
+      "start": "02:30",
+      "end": "03:10"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "act-strategy-1",
+      "owner": "韩磊",
+      "task": "给出 Q1 批量 API 与自定义字段的范围",
+      "due": "2026-12-17",
+      "assigned_by": "苏敏",
+      "status": "open",
+      "evidence": "苏敏：韩磊 12 月 17 日给 Q1 范围。",
+      "start": "04:00",
+      "end": "04:45"
+    },
+    {
+      "id": "act-strategy-2",
+      "owner": "陈岚",
+      "task": "整理 Q4 客户反馈清单",
+      "due": "2026-12-17",
+      "assigned_by": "苏敏",
+      "status": "open",
+      "evidence": "苏敏：陈岚 12 月 17 日整理客户反馈清单。",
+      "start": "04:00",
+      "end": "04:45"
+    },
+    {
+      "id": "act-strategy-3",
+      "owner": "唐凯",
+      "task": "确认前五客户的续约与功能需求",
+      "due": "2026-12-17",
+      "assigned_by": "苏敏",
+      "status": "open",
+      "evidence": "苏敏：唐凯 12 月 17 日确认前五客户。",
+      "start": "04:00",
+      "end": "04:45"
+    },
+    {
+      "id": "act-strategy-4",
+      "owner": "赵琪",
+      "task": "给出高用量客户触达限流的案例",
+      "due": "2026-12-16",
+      "assigned_by": "苏敏",
+      "status": "open",
+      "evidence": "苏敏：赵琪 12 月 16 日给限流案例。",
+      "start": "04:00",
+      "end": "04:45"
+    }
+  ],
+  "decisions": [
+    {
+      "summary": "Q1 优先做批量处理 API 与自定义字段模板",
+      "evidence": "苏敏：Q1 先做批量 API 和自定义字段。",
+      "start": "03:10",
+      "end": "04:00"
+    },
+    {
+      "summary": "Webhook 集成为 Q2 优先级；多语言和手写识别进入观察列表",
+      "evidence": "苏敏：Webhook 第二季度；多语言和手写识别进入观察列表。",
+      "start": "03:10",
+      "end": "04:00"
+    }
+  ],
+  "questions": [
+    {
+      "summary": "多语言和手写识别何时进入路线图？",
+      "evidence": "唐凯：多语言、手写识别需求在上升，但先不做。",
+      "start": "02:30",
+      "end": "03:10"
+    }
+  ],
+  "risks": [
+    {
+      "summary": "批量 API 的限流改造可能影响现有高用量客户",
+      "evidence": "赵琪：高用量客户触达限流。",
+      "start": "01:10",
+      "end": "01:50"
+    }
+  ]
+}

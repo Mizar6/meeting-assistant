@@ -1,0 +1,129 @@
+{
+  "meeting_id": "seed-2026-12-08-roadmap",
+  "title": "Q2 产品路线图评审",
+  "date": "2026-12-08",
+  "extracted_at": "2026-12-08T10:30:00",
+  "transcript_truncated": false,
+  "requirements": [
+    {
+      "id": "req-mobile-access",
+      "customer": "企业客户",
+      "summary": "支持移动端访问",
+      "change": "new",
+      "evidence": "唐凯：头部企业客户 Kroll、Hartmann 等五家，续约前都问移动端，已经算阻断项。",
+      "start": "00:20",
+      "end": "00:45"
+    },
+    {
+      "id": "req-onboarding-redesign",
+      "customer": "未明确",
+      "summary": "新用户引导流程改版",
+      "change": "new",
+      "evidence": "倪静：新引导流程 mockup 这版反馈不错，建议下次给 5 分钟明确建议。",
+      "start": "02:25",
+      "end": "03:00"
+    },
+    {
+      "id": "req-csv-export-fix",
+      "customer": "企业客户",
+      "summary": "修复 CSV 导出错误",
+      "change": "new",
+      "evidence": "唐凯：CSV 导出 bug 客户投诉很多。",
+      "start": "03:25",
+      "end": "03:50"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "act-roadmap-1",
+      "owner": "唐凯",
+      "task": "访谈 Top 5 企业客户，输出一页纸结论",
+      "due": "2026-12-14",
+      "assigned_by": "陈岚",
+      "status": "open",
+      "evidence": "陈岚：唐凯访谈 Top 5 企业客户，12 月 14 日给一页纸。",
+      "start": "04:25",
+      "end": "05:10"
+    },
+    {
+      "id": "act-roadmap-2",
+      "owner": "叶明",
+      "task": "拆移动端研发范围（MVP 与完整版）",
+      "due": "2026-12-14",
+      "assigned_by": "陈岚",
+      "status": "open",
+      "evidence": "陈岚：叶明拆研发范围，12 月 14 日。",
+      "start": "04:25",
+      "end": "05:10"
+    },
+    {
+      "id": "act-roadmap-3",
+      "owner": "陈岚",
+      "task": "安排刘威与叶明对齐移动端时间线",
+      "due": "2026-12-11",
+      "assigned_by": "陈岚",
+      "status": "open",
+      "evidence": "陈岚：我安排刘威和叶明对齐，12 月 11 日。",
+      "start": "01:45",
+      "end": "02:25"
+    },
+    {
+      "id": "act-roadmap-4",
+      "owner": "陈岚",
+      "task": "给 CSV 导出 bug 指派负责人",
+      "due": "2026-12-08",
+      "assigned_by": "陈岚",
+      "status": "open",
+      "evidence": "陈岚：负责人今天下班前由我指派。",
+      "start": "03:50",
+      "end": "04:25"
+    },
+    {
+      "id": "act-roadmap-5",
+      "owner": "倪静",
+      "task": "准备引导改版 go/no-go 的 5 分钟建议",
+      "due": "2026-12-15",
+      "assigned_by": "陈岚",
+      "status": "open",
+      "evidence": "陈岚：倪静准备 go/no-go。",
+      "start": "03:00",
+      "end": "03:25"
+    }
+  ],
+  "decisions": [
+    {
+      "summary": "CSV 导出 bug 列为 P1，修复前不排新功能",
+      "evidence": "陈岚：先按 P1，修复前不做新功能。",
+      "start": "03:50",
+      "end": "04:25"
+    },
+    {
+      "summary": "移动端 6 月上线时间没有当场拍板，转入会外对齐",
+      "evidence": "陈岚：6 月这个时间和研发评估冲突，今天先不拍。",
+      "start": "01:45",
+      "end": "02:25"
+    },
+    {
+      "summary": "新用户引导改版推迟到 12 月 15 日跟进会决策",
+      "evidence": "陈岚：下周跟进会决策。",
+      "start": "03:00",
+      "end": "03:25"
+    }
+  ],
+  "questions": [
+    {
+      "summary": "移动端是否能在 6 月峰会前交付？",
+      "evidence": "刘威：我希望 6 月可以用上。",
+      "start": "01:20",
+      "end": "01:45"
+    }
+  ],
+  "risks": [
+    {
+      "summary": "6 月峰会演示依赖移动端，而研发估算至少 3 个月",
+      "evidence": "叶明：最小可行版本至少 3 个月。",
+      "start": "00:45",
+      "end": "01:20"
+    }
+  ]
+}

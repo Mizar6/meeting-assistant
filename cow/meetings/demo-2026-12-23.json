@@ -1,0 +1,49 @@
+{
+  "id": "demo-2026-12-23",
+  "title": "客户需求评审（示例）",
+  "date": "2026-12-23",
+  "source": "demo",
+  "participants": [
+    {
+      "name": "张三",
+      "role": "产品经理",
+      "speaker": "说话人1"
+    },
+    {
+      "name": "李四",
+      "role": "研发",
+      "speaker": "说话人2"
+    },
+    {
+      "name": "王五",
+      "role": "测试",
+      "speaker": "说话人3"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "说话人1",
+      "start": 0,
+      "end": 5,
+      "text": "今天主要讨论客户的新需求。"
+    },
+    {
+      "speaker": "说话人2",
+      "start": 5,
+      "end": 15,
+      "text": "客户要求支持导出 Word 和 PDF，时间下周五。"
+    },
+    {
+      "speaker": "说话人1",
+      "start": 15,
+      "end": 25,
+      "text": "先做 Word，PDF 放到下个版本；王五负责测试。"
+    },
+    {
+      "speaker": "说话人3",
+      "start": 25,
+      "end": 35,
+      "text": "我下周三之前给测试报告。"
+    }
+  ]
+}

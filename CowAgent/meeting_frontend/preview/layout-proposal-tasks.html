@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>任务页布局提案</title>
+  <link rel="stylesheet" href="../src/styles.css">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="rail">
+    <div class="rail-brand"><span>小</span><span>会</span></div>
+    <nav class="rail-nav">
+      <button class="rail-item"><span class="rail-glyph">◉</span><span>会议</span></button>
+      <button class="rail-item"><span class="rail-glyph">◇</span><span>需求</span></button>
+      <button class="rail-item is-active"><span class="rail-glyph">✓</span><span>任务</span></button>
+      <button class="rail-item"><span class="rail-glyph">✳</span><span>问答</span></button>
+    </nav>
+    <div class="rail-foot"><span class="signal-dot"></span><span>待命</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div><span class="topbar-date">12月23日</span><h1>行动项</h1></div>
+      <div class="topbar-actions"><span class="badge badge-quiet">本地运行</span></div>
+    </header>
+    <main class="main">
+      <div class="preview-note">布局提案 · 每个会议一个区块，行动项在左、已定决策在右；此页仅为预览</div>
+      <div class="preview-toolbar">
+        <div class="preview-tabs">
+          <button class="is-active">全部会议</button>
+          <button>只看未完成</button>
+          <button>只看已完成</button>
+        </div>
+        <div class="preview-search"><input placeholder="搜索会议标题或日期"></div>
+        <span class="preview-count">17 项行动项 · 5 场会议 · 预览展示 2 组</span>
+      </div>
+
+      <section class="task-group">
+        <div class="group-head">
+          <h3>Q2 路线图跟进会</h3>
+          <span class="group-count">3 项行动项 · 3 项决策</span>
+          <span class="group-date">2026-12-15</span>
+        </div>
+        <div class="task-split">
+          <div class="tasks-panel">
+            <div class="subhead"><strong>行动项</strong><span>3</span></div>
+            <div class="task-row">
+              <div><strong>输出 PWA 技术方案</strong><p>陈岚：叶明 12 月 18 日给 PWA 技术方案。</p></div>
+              <span class="task-owner">叶明</span>
+              <span class="task-due">2026-12-18</span>
+            </div>
+            <div class="task-row">
+              <div><strong>输出引导改版 A 版本设计稿</strong><p>陈岚：倪静 12 月 18 日给设计稿。</p></div>
+              <span class="task-owner">倪静</span>
+              <span class="task-due">2026-12-18</span>
+            </div>
+            <div class="task-row">
+              <div><strong>反馈 Top 5 企业客户访谈结果</strong><p>陈岚：唐凯 12 月 17 日反馈客户访谈结果。</p></div>
+              <span class="task-owner">唐凯</span>
+              <span class="task-due">2026-12-17</span>
+            </div>
+          </div>
+          <aside class="decisions-panel">
+            <div class="subhead"><strong>已定决策</strong><span>3</span></div>
+            <div class="decision">
+              <span class="mark">✦</span>
+              <div><strong>移动端改为 PWA 先行，原生 App 延至 Q3</strong><p>陈岚：PWA 先行，原生放 Q3。</p></div>
+            </div>
+            <div class="decision">
+              <span class="mark">✦</span>
+              <div><strong>引导改版 A 版本进入开发</strong><p>陈岚：引导改版 A 版本进入开发。</p></div>
+            </div>
+            <div class="decision">
+              <span class="mark">✦</span>
+              <div><strong>CSV 导出错误已于 12 月 14 日解决</strong><p>陈岚：CSV 修复已合并，12 月 14 日解决。</p></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="task-group">
+        <div class="group-head">
+          <h3>Q4 产品战略与路线图评审</h3>
+          <span class="group-count">4 项行动项 · 2 项决策</span>
+          <span class="group-date">2026-12-10</span>
+        </div>
+        <div class="task-split">
+          <div class="tasks-panel">
+            <div class="subhead"><strong>行动项</strong><span>4</span></div>
+            <div class="task-row">
+              <div><strong>给出 Q1 批量 API 与自定义字段的范围</strong><p>苏敏：韩磊 12 月 17 日给 Q1 范围。</p></div>
+              <span class="task-owner">韩磊</span>
+              <span class="task-due">2026-12-17</span>
+            </div>
+            <div class="task-row">
+              <div><strong>整理 Q4 客户反馈清单</strong><p>苏敏：陈岚 12 月 17 日整理客户反馈清单。</p></div>
+              <span class="task-owner">陈岚</span>
+              <span class="task-due">2026-12-17</span>
+            </div>
+            <div class="task-row">
+              <div><strong>给出高用量客户触达限流的案例</strong><p>苏敏：赵琪 12 月 16 日给限流案例。</p></div>
+              <span class="task-owner">赵琪</span>
+              <span class="task-due">2026-12-16</span>
+            </div>
+            <div class="task-row">
+              <div><strong>确认前五客户的续约与功能需求</strong><p>苏敏：唐凯 12 月 17 日确认前五客户。</p></div>
+              <span class="task-owner">唐凯</span>
+              <span class="task-due">2026-12-17</span>
+            </div>
+          </div>
+          <aside class="decisions-panel">
+            <div class="subhead"><strong>已定决策</strong><span>2</span></div>
+            <div class="decision">
+              <span class="mark">✦</span>
+              <div><strong>Q1 优先做批量处理 API 与自定义字段模板</strong><p>苏敏：Q1 先做批量 API 和自定义字段。</p></div>
+            </div>
+            <div class="decision">
+              <span class="mark">✦</span>
+              <div><strong>Webhook 集成为 Q2 优先级；多语言和手写识别进入观察列表</strong><p>苏敏：Webhook 第二季度；多语言和手写识别进入观察列表。</p></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>
+

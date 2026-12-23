@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>需求页布局提案</title>
+  <link rel="stylesheet" href="../src/styles.css">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="rail">
+    <div class="rail-brand"><span>小</span><span>会</span></div>
+    <nav class="rail-nav">
+      <button class="rail-item"><span class="rail-glyph">◉</span><span>会议</span></button>
+      <button class="rail-item is-active"><span class="rail-glyph">◇</span><span>需求</span></button>
+      <button class="rail-item"><span class="rail-glyph">✓</span><span>任务</span></button>
+      <button class="rail-item"><span class="rail-glyph">✳</span><span>问答</span></button>
+    </nav>
+    <div class="rail-foot"><span class="signal-dot"></span><span>待命</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div><span class="topbar-date">12月23日</span><h1>需求脉络</h1></div>
+      <div class="topbar-actions"><span class="badge badge-quiet">本地运行</span></div>
+    </header>
+    <main class="main">
+      <div class="preview-note">布局提案 · 按来源会议分组，一条需求一行；此页仅为预览</div>
+      <div class="preview-toolbar">
+        <div class="preview-tabs">
+          <button class="is-active">全部</button>
+          <button>进行中</button>
+          <button>已完成</button>
+        </div>
+        <div class="preview-search"><input placeholder="搜索会议标题或日期"></div>
+        <span class="preview-count">9 项需求 · 4 场来源会议</span>
+      </div>
+
+      <section class="req-group">
+        <div class="group-head">
+          <h3>客户需求评审（示例）</h3>
+          <span class="group-count">1 项</span>
+          <span class="group-date">2026-12-23</span>
+        </div>
+        <div class="req-row req-header"><span>需求</span><span>客户</span><span>状态</span></div>
+        <div class="req-row">
+          <div class="req-title"><strong>支持导出 Word 和 PDF</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">未明确</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+      </section>
+
+      <section class="req-group">
+        <div class="group-head">
+          <h3>Q4 产品战略与路线图评审</h3>
+          <span class="group-count">3 项</span>
+          <span class="group-date">2026-12-10</span>
+        </div>
+        <div class="req-row req-header"><span>需求</span><span>客户</span><span>状态</span></div>
+        <div class="req-row">
+          <div class="req-title"><strong>批量处理 API</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">企业客户</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+        <div class="req-row">
+          <div class="req-title"><strong>自定义字段抽取模板</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">全部客户</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+        <div class="req-row">
+          <div class="req-title"><strong>Webhook 集成</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">技术型客户</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+      </section>
+
+      <section class="req-group">
+        <div class="group-head">
+          <h3>Q2 产品路线图评审</h3>
+          <span class="group-count">3 项</span>
+          <span class="group-date">2026-12-08</span>
+        </div>
+        <div class="req-row req-header"><span>需求</span><span>客户</span><span>状态</span></div>
+        <div class="req-row">
+          <div class="req-title"><strong>移动端访问：先上线 PWA，原生 App 延至 Q3</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">企业客户</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+        <div class="req-row">
+          <div class="req-title"><strong>新用户引导流程改版，先上线 A 版本</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">未明确</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+        <div class="req-row">
+          <div class="req-title"><strong>CSV 导出错误已修复</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">企业客户</span>
+          <span class="req-status"><span class="badge badge-mint">已完成</span></span>
+        </div>
+      </section>
+
+      <section class="req-group">
+        <div class="group-head">
+          <h3>登录体验升级评审</h3>
+          <span class="group-count">2 项</span>
+          <span class="group-date">2026-11-25</span>
+        </div>
+        <div class="req-row req-header"><span>需求</span><span>客户</span><span>状态</span></div>
+        <div class="req-row">
+          <div class="req-title"><strong>支持 Passkey 无密码登录（分阶段）</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">未明确</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+        <div class="req-row">
+          <div class="req-title"><strong>兼容旧系统登录方式并提供迁移路径</strong><button class="history-link">查看历史</button></div>
+          <span class="req-customer">老系统客户</span>
+          <span class="req-status"><span class="badge badge-amber">进行中</span></span>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>
+

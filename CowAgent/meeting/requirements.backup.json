@@ -1,0 +1,23 @@
+{
+  "requirements": [
+    {
+      "id": "req-cf7c78be",
+      "customer": "未明确",
+      "summary": "支持导出 Word 和 PDF",
+      "status": "open",
+      "first_seen": "demo-2026-12-23",
+      "last_seen": "demo-2026-12-23",
+      "history": [
+        {
+          "meeting_id": "demo-2026-12-23",
+          "date": "2026-12-23",
+          "change": "new",
+          "summary": "支持导出 Word 和 PDF",
+          "evidence": "李四（研发）：客户要求支持导出 Word 和 PDF，时间下周五。",
+          "start": "00:05",
+          "end": "00:15"
+        }
+      ]
+    }
+  ]
+}
