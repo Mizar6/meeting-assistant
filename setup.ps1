@@ -5,9 +5,18 @@ $cowAgent = Join-Path $root "CowAgent"
 $wlkRoot = Join-Path $root "WhisperLiveKit"
 $python311 = Join-Path $root "runtime\python311\python.exe"
 $python312 = Join-Path $root "runtime\python312\python.exe"
-$uv = Join-Path $root "tools\uv.exe"
+$toolsDir = Join-Path $root "tools"
+$uv = Join-Path $toolsDir "uv.exe"
 
-if (-not (Test-Path $uv)) { throw "Missing tools\uv.exe" }
+New-Item -ItemType Directory -Force $toolsDir | Out-Null
+if (-not (Test-Path $uv)) {
+    Write-Host "Downloading uv..."
+    $uvZip = Join-Path $toolsDir "uv.zip"
+    Invoke-WebRequest -Uri "https://github.com/astral-sh/uv/releases/latest/download/uv-x86_64-pc-windows-msvc.zip" -OutFile $uvZip
+    Expand-Archive -Path $uvZip -DestinationPath $toolsDir -Force
+    Remove-Item $uvZip -Force -ErrorAction SilentlyContinue
+}
+if (-not (Test-Path $uv)) { throw "Missing tools\uv.exe after download" }
 
 if (-not (Test-Path (Join-Path $cowAgent ".venv\Scripts\python.exe"))) {
     Write-Host "Creating CowAgent environment..."
