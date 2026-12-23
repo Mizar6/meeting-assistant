@@ -9,6 +9,7 @@ venv*
 python
 !agent/tools/python/
 config.json
+!/config.json
 QR.png
 nohup.out
 tmp

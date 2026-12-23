@@ -461,7 +461,7 @@ def _proxy_chat(body):
         raise ValueError("message is required")
     config_path = HERE.parent / "config.json"
     token = os.environ.get("COWAGENT_API_TOKEN", "")
-    model = "qwen3-32k"
+    model = "deepseek-flash"
     try:
         cfg = json.loads(config_path.read_text(encoding="utf-8-sig"))
         token = token or str(cfg.get("external_api_token") or "")

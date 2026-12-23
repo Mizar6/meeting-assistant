@@ -145,9 +145,9 @@ kept per meeting and aggregated by `meeting_tasks` / `meeting_decisions`.
 
 ## Start
 
-Run `C:\Users\lucifer\Desktop\CowAgent\start-cowagent.ps1`. It sets the Vulkan
-Ollama environment, starts Ollama if needed, and launches the CowAgent web
-console on `http://localhost:9899`.
+Run `start.ps1` in the repository root (or double-click `启动会议助手.bat`).
+It starts WhisperLiveKit, the ingest service, the meeting API, and CowAgent;
+the meeting workspace is at `http://127.0.0.1:8770/`.
 
 ## Windows capture client
 

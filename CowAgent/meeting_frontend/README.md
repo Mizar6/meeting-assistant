@@ -9,17 +9,12 @@
 
 ## 运行
 
-先确认后端在运行：
-
-```powershell
-cd C:\Users\lucifer\Desktop\CowAgent
-.\start-cowagent.ps1
-```
+先确认后端在运行：在仓库根目录运行 `.\start.ps1`（或双击 `启动会议助手.bat`）。
 
 然后启动前端：
 
 ```powershell
-cd C:\Users\lucifer\Desktop\CowAgent\meeting_frontend
+cd CowAgent\meeting_frontend
 npm install
 npm run dev
 ```
