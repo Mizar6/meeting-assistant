@@ -66,6 +66,11 @@ function Start-LocalService {
 }
 
 Write-Host "Preparing portable paths..."
+if (-not (Test-Path $cowPython) -or -not (Test-Path $wlkPython)) {
+    Write-Host "First run: installing dependencies..."
+    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $root "setup.ps1")
+    if ($LASTEXITCODE -ne 0) { throw "Dependency setup failed" }
+}
 Set-PyVenvHome -VenvDir (Join-Path $cowAgent ".venv") -BaseDir (Join-Path $root "runtime\python311")
 Set-PyVenvHome -VenvDir (Join-Path $wlkRoot ".venv") -BaseDir (Join-Path $root "runtime\python312")
 
